@@ -1,0 +1,23 @@
+body{
+    background-color: black;
+}
+#text1{
+    color: rgb(124, 26, 80);
+    text-shadow: 15px 0px aqua;
+    text-align: center;
+    font-size: 77px;
+    font-family:"UnifrakturCook", cursive;
+}
+#text2{
+    color: rgb(14, 19, 145);
+    text-shadow: 16px 15px 3px blanchedalmond;
+    font-size: 77px;
+    text-align: center;
+}
+#text3{
+    color: white;
+    font-size: 77px;
+    text-shadow: 13px 10px 6px aquamarine , 12px 2px 2px peru;
+    font-size: 77px;
+    text-align: center;
+}
